@@ -27,6 +27,10 @@ Desenvolvo e mantenho módulos de um ERP web com C#, ASP.NET Core e Angular. Imp
 
 Modernizei um sistema legado de gestão agropecuária de PHP e HTML para React, TypeScript e Firebase. Reestruturei a navegação e implementei relatórios financeiros com consolidação de despesas, controle de custos e comparação entre orçamento previsto e realizado.
 
+**2Day · Estagiário em desenvolvimento web · 2024–2025**
+
+Desenvolvi funcionalidades full stack para a plataforma educacional IAQuiz com Laravel, Vue e Inertia.js. Integrei a API da OpenAI para gerar materiais didáticos e implementei um fluxo de OCR orientado a eventos na AWS Lambda para automatizar a correção de avaliações.
+
 ## Linguagens e tecnologias
 
 **Linguagens**<br>

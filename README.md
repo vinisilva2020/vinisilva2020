@@ -27,6 +27,10 @@ I develop and maintain modules for a web ERP using C#, ASP.NET Core, and Angular
 
 I migrated a legacy agricultural management system from PHP and HTML to React, TypeScript, and Firebase. I reworked the navigation and built financial reports that consolidate expenses, track costs, and compare actual spending against budgets.
 
+**2Day · Web development intern · 2024–2025**
+
+I built full-stack features for IAQuiz, an educational platform, using Laravel, Vue, and Inertia.js. I integrated the OpenAI API to generate teaching materials and implemented an event-driven OCR workflow on AWS Lambda to automate assessment grading.
+
 ## Languages & tools
 
 **Languages**<br>
