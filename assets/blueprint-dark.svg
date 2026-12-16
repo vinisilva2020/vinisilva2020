@@ -30,7 +30,7 @@
     <path fill="#a897ff" d="M48 39h34v4H48z"/>
     <g font-family="system-ui,Segoe UI,sans-serif" font-weight="700" font-size="43" letter-spacing="-1.5" fill="#f0efff">
       <text x="48" y="100">Full Stack</text>
-      <text x="48" y="153">Data Engineering</text>
+      <text x="48" y="153">API Integration</text>
     </g>
     <path d="M48 176h336" stroke="url(#edge)" stroke-width="2"/>
     <circle cx="384" cy="176" r="4" fill="#85f5dc"/>

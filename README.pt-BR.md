@@ -1,6 +1,6 @@
 # Vinicius Silva da Silva
 
-**Desenvolvedor full stack na Venda ERP · Bolsista em Ciência de Dados no Projeto Escult**
+**Desenvolvedor full stack na Venda ERP**
 
 [English](https://github.com/vinisilva2020) · [E-mail](mailto:viniciussilvadasilva1207@gmail.com)
 
@@ -9,12 +9,28 @@
   <img src="assets/blueprint-light.svg" width="800" alt="">
 </picture>
 
-Desenvolvo funcionalidades e integrações para ERP com **C#, .NET e Angular**, incluindo a integração com o iFood e melhorias no fluxo de PDV. No Escult, desenvolvo e mantenho **pipelines ETL/ELT** e valido dados do warehouse com **PySpark e Trino**. Curso Engenharia de Software na **UNIPAMPA**.
+## Sobre mim
+
+Sou desenvolvedor full stack com foco em **desenvolvimento de APIs REST, integrações entre sistemas e manutenção de software legado**. Trabalho com C#, ASP.NET Core, Angular e TypeScript em um ERP em produção, do levantamento de regras de negócio à implementação de funcionalidades, correção de bugs e refatoração de fluxos existentes.
+
+Curso **Engenharia de Software na UNIPAMPA**. Meu interesse é entender como decisões de arquitetura e de modelagem afetam a evolução de um sistema, especialmente quando ele já atende usuários e precisa incorporar novas integrações.
+
+**Interesses técnicos** · Arquitetura de software · Padrões de projeto · Design de APIs e integração entre sistemas · Refatoração e modernização de legado
+
+## Experiência profissional
+
+**Venda ERP · Desenvolvedor full stack · 2025–atual**
+
+Desenvolvo e mantenho módulos de um ERP web com C#, ASP.NET Core e Angular. Implementei a integração com o iFood para centralizar pedidos no ERP, participei da modernização da integração com o PDV e automatizei o fluxo de cancelamento de contratos.
+
+**Capataz · Desenvolvedor full stack freelancer · 2024–2025**
+
+Modernizei um sistema legado de gestão agropecuária de PHP e HTML para React, TypeScript e Firebase. Reestruturei a navegação e implementei relatórios financeiros com consolidação de despesas, controle de custos e comparação entre orçamento previsto e realizado.
 
 ## Linguagens e tecnologias
 
 **Linguagens**<br>
-`C#` `TypeScript` `JavaScript` `Python` `SQL` `PHP`
+<img src="assets/languages/csharp.svg" width="22" height="22" alt=""> <code>C#</code> · <img src="assets/languages/typescript.svg" width="22" height="22" alt=""> <code>TypeScript</code> · <img src="assets/languages/javascript.svg" width="22" height="22" alt=""> <code>JavaScript</code> · <img src="assets/languages/python.svg" width="22" height="22" alt=""> <code>Python</code> · <img src="assets/languages/sql.svg" width="22" height="22" alt=""> <code>SQL</code> · <img src="assets/languages/php.svg" width="22" height="22" alt=""> <code>PHP</code>
 
 **Aplicações web e APIs**<br>
 `ASP.NET Core` `Entity Framework Core` `Angular` `React` `Vue` `Django REST Framework` `Laravel`
