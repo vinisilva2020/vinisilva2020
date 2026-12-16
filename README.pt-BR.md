@@ -7,7 +7,7 @@
 
 **Desenvolvedor full stack · Engenharia de dados**
 
-[English](https://github.com/vinisilva2020) · [E-mail](mailto:viniciussilvadasilva1207@gmail.com) · [Atividade no GitHub](https://github.com/vinisilva2020?tab=overview#contribution-activity)
+[English](https://github.com/vinisilva2020) · [E-mail](mailto:viniciussilvadasilva1207@gmail.com)
 
 Desenvolvo e mantenho aplicações web, APIs e integrações em produção. Na **Venda ERP**, trabalho com .NET e Angular, incluindo a integração com o iFood e a modernização do fluxo de ponto de venda. No **Projeto Escult**, trabalho em pipelines que preparam e validam dados para o data warehouse com PySpark e Trino.
 
