@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/signal-dark.svg">
-  <img src="assets/signal-light.svg" width="800" height="160" alt="">
+  <img src="assets/signal-light.svg" width="800" alt="">
 </picture>
 
 # Vinicius Silva da Silva
