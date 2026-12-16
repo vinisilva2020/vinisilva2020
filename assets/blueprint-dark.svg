@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="208" viewBox="0 0 800 208">
+  <defs>
+    <linearGradient id="background">
+      <stop stop-color="#101529"/>
+      <stop offset="1" stop-color="#1d1b39"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#a897ff"/>
+      <stop offset="1" stop-color="#85f5dc"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#38345b" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="798" height="206" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#background)" d="M0 0h800v208H0z"/>
+    <path fill="url(#grid)" opacity=".58" d="M433 0h367v208H433z"/>
+    <path stroke="#38345b" stroke-width="1" d="M433 0v208"/>
+    <g fill="none" stroke="url(#edge)" stroke-width="3" opacity=".85" stroke-linejoin="round">
+      <path d="M527 118l87-46 92 46-92 46z"/>
+      <path d="M527 96l87-46 92 46-92 46z"/>
+      <path fill="#1d1b39" d="M527 74l87-46 92 46-92 46z"/>
+      <path d="M614 49v48m-46-24 46 24 50-24m-50 69v22"/>
+    </g>
+    <g fill="#85f5dc">
+      <circle cx="614" cy="49" r="5"/><circle cx="568" cy="73" r="4"/>
+      <circle cx="664" cy="73" r="4"/><circle cx="614" cy="97" r="5"/>
+    </g>
+    <path fill="#a897ff" d="M48 39h34v4H48z"/>
+    <g font-family="system-ui,Segoe UI,sans-serif" font-weight="700" font-size="43" letter-spacing="-1.5" fill="#f0efff">
+      <text x="48" y="100">Full Stack</text>
+      <text x="48" y="153">Data Engineering</text>
+    </g>
+    <path d="M48 176h336" stroke="url(#edge)" stroke-width="2"/>
+    <circle cx="384" cy="176" r="4" fill="#85f5dc"/>
+  </g>
+  <rect x="1" y="1" width="798" height="206" rx="22" fill="none" stroke="#38345b" stroke-width="2"/>
+</svg>

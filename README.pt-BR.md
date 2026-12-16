@@ -1,42 +1,44 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/signal-dark.svg">
-  <img src="assets/signal-light.svg" width="800" alt="">
-</picture>
-
 # Vinicius Silva da Silva
 
-**Desenvolvedor full stack · Engenharia de dados**
+**Desenvolvedor full stack na Venda ERP · Bolsista em Ciência de Dados no Projeto Escult**
 
 [English](https://github.com/vinisilva2020) · [E-mail](mailto:viniciussilvadasilva1207@gmail.com)
 
-Desenvolvo e mantenho aplicações web, APIs e integrações em produção. Na **Venda ERP**, trabalho com .NET e Angular, incluindo a integração com o iFood e a modernização do fluxo de ponto de venda. No **Projeto Escult**, trabalho em pipelines que preparam e validam dados para o data warehouse com PySpark e Trino.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/blueprint-dark.svg">
+  <img src="assets/blueprint-light.svg" width="800" alt="">
+</picture>
 
-## Projetos em destaque
+Desenvolvo funcionalidades e integrações para ERP com **C#, .NET e Angular**, incluindo a integração com o iFood e melhorias no fluxo de PDV. No Escult, desenvolvo e mantenho **pipelines ETL/ELT** e valido dados do warehouse com **PySpark e Trino**. Curso Engenharia de Software na **UNIPAMPA**.
 
-### [BlendES Web App](https://github.com/vinisilva2020/blendes-web-app)
+## Linguagens e tecnologias
 
-Software de pesquisa do LabISE / UNIPAMPA que transforma um método de diagnóstico organizacional em um fluxo guiado. A API em Django REST verifica os requisitos antes de avançar de etapa e gera relatórios de riscos e processos. O frontend em Vue e os serviços PostgreSQL e Redis rodam em um ambiente documentado com Docker Compose.
+**Linguagens**<br>
+`C#` `TypeScript` `JavaScript` `Python` `SQL` `PHP`
 
-### [BlendES Flow](https://github.com/vinisilva2020/blendes_flow)
+**Aplicações web e APIs**<br>
+`ASP.NET Core` `Entity Framework Core` `Angular` `React` `Vue` `Django REST Framework` `Laravel`
 
-Implementação colaborativa do método BlendES, desenvolvida em uma pesquisa vinculada à FAPERGS. Minhas contribuições incluem um organograma interativo em Vue e a configuração de cache Redis no backend Django.
+**Engenharia de dados**<br>
+`PySpark` `Apache Spark` `Trino` `ETL/ELT` `Arquitetura Medallion`
 
-### [Sistema de delivery · Engenharia de Software Seguro](https://github.com/vinisilva2020/engenharia-de-software-seguro-2026)
+**Bancos e infraestrutura**<br>
+`PostgreSQL` `Redis` `Firebase` `Docker Compose` `AWS Lambda` `Git`
 
-Projeto de disciplina realizado em equipe na UNIPAMPA. O protótipo em FastAPI demonstra controle de acesso por papéis e um circuit breaker para um gateway de pagamento simulado. A implementação é acompanhada de diagramas de arquitetura e testes automatizados.
+## Projetos recentes
 
-## Tecnologias
+### [BlendES Web App →](https://github.com/vinisilva2020/blendes-web-app)
 
-- **Aplicações e APIs** · C#, ASP.NET Core, TypeScript, Angular, Python, Django REST Framework, Vue, PHP, Laravel, React
-- **Engenharia de dados** · PySpark, Apache Spark, Trino SQL, ETL/ELT, arquitetura Medallion
-- **Bancos e infraestrutura** · PostgreSQL, Redis, Firebase, Docker Compose, AWS Lambda
-- **IA aplicada** · Integração com a API da OpenAI para conteúdo educacional e OCR orientado a eventos para correção de avaliações
+**Software de pesquisa · LabISE / UNIPAMPA**
 
-## Experiência e formação
+Aplicação para diagnóstico organizacional e priorização de riscos. A API verifica os critérios de conclusão antes de avançar de etapa e gera relatórios de riscos e práticas. O frontend em Vue e os serviços de backend têm um ambiente documentado com Docker Compose.
 
-- **Venda ERP** · Desenvolvedor full stack · 2025–atual. Módulos de ERP, APIs REST, modernização de legado e automação de processos.
-- **Projeto Escult** · Bolsista em Ciência de Dados · 2026–atual. Transformações para o data warehouse e validação de dados nas camadas Bronze, Silver e Gold.
-- **Capataz** · Desenvolvedor full stack freelancer · 2024–2025. Migração de um sistema legado de gestão agropecuária para React, TypeScript e Firebase e implementação de relatórios financeiros.
-- **2Day** · Estagiário em desenvolvimento web · 2024–2025. Desenvolvimento de funcionalidades do IAQuiz, incluindo geração de conteúdo com IA e um fluxo serverless de OCR.
-- **UNIPAMPA** · Graduação em Engenharia de Software · Conclusão prevista em 2028.
-- **Instituto Federal Farroupilha** · Técnico em Informática · 2023.
+`Django REST Framework` `Vue` `TypeScript` `PostgreSQL` `Redis`
+
+### [Aula de Lakehouse · AULA-LAKEHOUSE →](https://github.com/vinisilva2020/AULA-LAKEHOUSE)
+
+**Aula prática · Operação de storage**
+
+Guia para instalar o storage do Lakehouse, validar buckets S3, configurar permissões por projeto e enviar um arquivo à área de Landing. Mostra como o catálogo Iceberg e as camadas Bronze, Silver e Gold se encaixam no fluxo.
+
+`Apache Iceberg` `Project Nessie` `SeaweedFS` `S3` `Docker Compose`
