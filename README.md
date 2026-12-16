@@ -19,7 +19,7 @@ I study **Software Engineering at UNIPAMPA**. I’m interested in how architectu
 
 ## Professional experience
 
-**Venda ERP · Full-stack developer · 2025–present**
+**Venda ERP · Full-stack developer · 2026–present**
 
 I develop and maintain modules for a web ERP using C#, ASP.NET Core, and Angular. I built the iFood integration that centralizes delivery orders in the ERP, helped modernize the point-of-sale integration, and automated a contract cancellation workflow.
 

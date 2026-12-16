@@ -19,7 +19,7 @@ Curso **Engenharia de Software na UNIPAMPA**. Meu interesse é entender como dec
 
 ## Experiência profissional
 
-**Venda ERP · Desenvolvedor full stack · 2025–atual**
+**Venda ERP · Desenvolvedor full stack · 2026–atual**
 
 Desenvolvo e mantenho módulos de um ERP web com C#, ASP.NET Core e Angular. Implementei a integração com o iFood para centralizar pedidos no ERP, participei da modernização da integração com o PDV e automatizei o fluxo de cancelamento de contratos.
 
